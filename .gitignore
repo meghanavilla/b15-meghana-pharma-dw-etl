@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials and environment configuration
+config/config.ini
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Generated files
+output/
+*.csv
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
